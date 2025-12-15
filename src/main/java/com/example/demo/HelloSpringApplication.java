@@ -7,7 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class HelloSpringApplication {
 
 	public static void main(String[] args) {
-		System.out.println("Hello Jenkins");
+		System.out.println("Hello Jenkins world");
 		SpringApplication.run(HelloSpringApplication.class, args);
 	}
 
